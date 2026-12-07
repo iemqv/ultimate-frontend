@@ -1,6 +1,6 @@
 # From brief to composition
 
-Use this for a new visual world or a substantial redesign. The sketches can stay in working notes. The deliverable is the working screen, not a design manifesto.
+Use this for a product or reading surface, new or substantially redesigned: a tool, dashboard, checkout, catalog, documentation or article. The sketches can stay in working notes. The deliverable is the working screen, not a design manifesto. [Build the frame](build-the-frame.md) covers media, type checks and the first frame.
 
 ## Find material before style
 
@@ -12,11 +12,11 @@ Write one art-direction sentence with consequences: “The visitor examines ___,
 
 Before sketching, try the page as one plausible visitor: “I need to find out ___ before I can ___.” Use a question the available material can answer. For instance, a first-time visitor may need to tell which option requires prior experience. The useful change may be showing that prerequisite beside the option, not adding a quiz, filter or booking flow. For an exhibition or a story, the task may simply be finding a work and looking at it closely. Don't turn every visit into a purchase. If the brief already specifies the task and flow, use those; don't invent another.
 
-Locate the moment where an answer would otherwise require guessing, remembering a value, or opening each option in turn. Put that evidence where the choice happens. Keep comparable facts in the same order; stack label and value when inline wrapping breaks their connection on a phone. Leave optional explanation behind a disclosure, not the condition that determines the choice. If a fact is unknown, do not manufacture it to complete the layout.
+Locate the moment where an answer would otherwise require guessing, remembering a value, or opening each option in turn. Put that evidence where the choice happens. Keep comparable facts in the same order; stack label and value when inline wrapping breaks their connection on a phone. Leave optional explanation behind a disclosure, not the condition that determines the choice. If a fact is unknown, do not manufacture it to complete the layout. The same goes for behavior: don't invent persistence, validation rules or new options the brief and data don't establish. Leave a clearly marked stub where the real integration goes.
 
 ## Compare structures when the choice matters
 
-Before final markup, place a real title or representative item, the action, the dominant mass, and the reading path. If two structures could serve the task and the choice changes the experience, sketch them with the same content using shorthand or disposable thumbnails. Include the next useful state where it helps decide. No second production comp is required. For an approved comp, skip the audition and reproduce it. Hold specified decisions constant; for tools and reading surfaces compare retrieval, grouping, or navigation, not competing art styles.
+Before final markup, place a real title or representative item, the action, the dominant mass, and the reading path. If two structures could serve the task and the choice changes the experience, sketch them with the same content using shorthand or disposable thumbnails. Include the next useful state where it helps decide. No second production comp is required. Hold specified decisions constant, and compare retrieval, grouping, or navigation, not competing art styles.
 
 If the obvious category template obscures the subject, consider a different role for it: it could *be* the navigation, establish an ordering, or reveal information through an action instead of sitting beside a slogan. Recoloring the same layout is not a second idea. A conventional list can win if it serves the actual task better; name the concrete reason.
 

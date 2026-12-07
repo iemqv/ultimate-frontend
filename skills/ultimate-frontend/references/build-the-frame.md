@@ -1,5 +1,11 @@
 # Build the frame around the evidence
 
+## With an approved comp
+
+The comp has already made the decisions this page describes. Compare at its actual viewport and state. Preserve the supplied crop, typography, working edges and ordering. Name the important regions and inspect each one and the relationships between them; a matching background cannot compensate for a missing focal element. When the [engine](engine-workflow.md) is available, declare the approved PNG and those regions in the contract. If the reference or the matching capture is missing, report the affected fidelity check as unverified.
+
+Use the rest of this page only where the comp leaves something open: an unspecified width, a missing state, or real content longer than the comp's. Adapt within the comp's relationships rather than inventing another visual direction.
+
 ## Make the expensive part first
 
 Identify the region that carries the design. Give it actual content at delivery quality before constructing a page around it. A tiny preview nested inside a shadowed panel inside another container is rarely evidence at a useful scale.
@@ -11,14 +17,12 @@ Identify the region that carries the design. Give it actual content at delivery 
 
 ## Set the frame
 
-Choose the primary edge or axis. Place content by its relationship to that edge; give the focal region a deliberate extent and the labels a quieter register readable at normal zoom. Specify one crossing of scale or density between the first and next beat. Build with semantic source order and fluid dimensions. The phone frame is a new crop and order, not a vertical stack of every desktop introduction followed by the substance. Keep the work and its most important affordance in reach.
+Choose the primary edge or axis. Place content by its relationship to that edge; give the focal region a deliberate extent and the labels a quieter register readable at normal zoom. Make the next beat differ from the first in scale or density, so the visitor sees that the question has changed. Build with semantic source order and fluid dimensions. The phone frame is a new crop and order, not a vertical stack of every desktop introduction followed by the substance. Keep the work and its most important affordance in reach.
 
 Check an actual long title and a short one in the available font **in the requested script**. Compare adjacent roles, not font names: a display face may carry the voice, but body and controls must remain comfortable. Set the type hierarchy, text measure, gutters, quiet surfaces and emphasis as shared CSS roles. Size the frame to content; don't use an arbitrary viewport height that clips an item at laptop height. If photography or an expressive typeface is unavailable, solve with material and composition, not five new decorative effects.
 
-## Hold the first frame against the lock
+## Hold the first frame
 
 At desktop and phone widths, inspect what lands before scrolling: which shape dominates, which evidence is legible, which action looks possible. Then inspect the next beat. If your declared subject is merely an inset to a large introduction, the artifact was demoted. Promote it in the layout or make the introductory words part of the work, rather than shrinking them a little. If a second section looks like a stock block from a different site, use the first frame's organizing relationship to answer its new question. Don't repeat the entire hero at a smaller size.
-
-For an approved comp, compare at its actual viewport and state. Preserve the supplied crop, typography, working edges and ordering. If narrower behavior is unspecified, adapt within those relationships rather than inventing another visual direction. Use the [engine workflow](engine-workflow.md) to declare the approved PNG and its important regions. Inspect each region and the relationships between them; a matching background cannot compensate for a missing focal element. If the reference or the matching capture is missing, report the affected fidelity check as unverified.
 
 Only then spend time on motion and polish. Preserve the stable first frame with JS disabled where practical and reduced motion enabled. Content that enters only after a timer, hover, scroll animation or essential network font has not arrived yet.
