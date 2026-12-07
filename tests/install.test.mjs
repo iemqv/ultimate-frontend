@@ -55,7 +55,7 @@ test('npx installs from the packed artifact with an empty offline cache', t => {
   const pack = npm(root, 'pack', '--json', '--pack-destination', packages);
   assert.equal(pack.status, 0, pack.stderr);
   const [manifest] = JSON.parse(pack.stdout);
-  for (const { path } of manifest.files) assert.match(path, /^(?:bin\/|skills\/|licenses\/|LICENSE$|NOTICE$|ATTRIBUTION\.md$|package\.json$|README\.md$)/);
+  for (const { path } of manifest.files) assert.match(path, /^(?:bin\/|lib\/|skills\/|licenses\/|LICENSE$|NOTICE$|ATTRIBUTION\.md$|package\.json$|README\.md$)/);
   const result = spawnSync(process.execPath, [join(dirname(process.env.npm_execpath), 'npx-cli.js'), '--yes',
     '--package', join(packages, manifest.filename), '--', 'ultimate-frontend', 'install', '--agent', 'codex', '--agent', 'claude'], {
     cwd, encoding: 'utf8', env: { ...process.env, npm_config_offline: 'true', npm_config_cache: join(cwd, 'cache') },
