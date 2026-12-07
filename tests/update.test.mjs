@@ -12,6 +12,8 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const cli = join(root, 'bin/ultimate-frontend.mjs');
 const version = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8')).version;
 const skill = 'ultimate-frontend';
+// Paths print with the platform separator; compare them with forward slashes.
+const slash = (text) => text.replace(/\\/g, '/');
 
 function sandbox(t) {
   const dir = mkdtempSync(join(tmpdir(), 'uf-update-'));
@@ -20,8 +22,15 @@ function sandbox(t) {
   const cwd = join(dir, 'project');
   mkdirSync(home);
   mkdirSync(cwd);
-  const env = { PATH: process.env.PATH, SYSTEMROOT: process.env.SYSTEMROOT, HOME: home, USERPROFILE: home, ULTIMATE_FRONTEND_HOME: home, ULTIMATE_FRONTEND_NO_UPDATE_CHECK: '1' };
-  const run = (...args) => spawnSync(process.execPath, [cli, ...args], { cwd, encoding: 'utf8', env });
+  // A minimal environment keeps CI, CLAUDE_CONFIG_DIR and the real home out of the run.
+  // Windows still needs its temporary and system folders, or os.tmpdir() points at C:\Windows\Temp.
+  const keep = ['PATH', 'SYSTEMROOT', 'COMSPEC', 'TEMP', 'TMP', 'TMPDIR', 'APPDATA', 'LOCALAPPDATA'];
+  const env = { ...Object.fromEntries(keep.filter(k => process.env[k]).map(k => [k, process.env[k]])),
+    HOME: home, USERPROFILE: home, ULTIMATE_FRONTEND_HOME: home, ULTIMATE_FRONTEND_NO_UPDATE_CHECK: '1' };
+  const run = (...args) => {
+    const r = spawnSync(process.execPath, [cli, ...args], { cwd, encoding: 'utf8', env });
+    return { ...r, stdout: slash(r.stdout), stderr: slash(r.stderr) };
+  };
   return { home, cwd, env, run };
 }
 
