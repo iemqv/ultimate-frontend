@@ -56,6 +56,7 @@ pub fn plan(c: &Contract) -> Plan {
                 "creative-build.md",
                 "direction-studies.md",
                 "build-the-frame.md",
+                "signs.md",
             ]);
             if !c
                 .direction
@@ -91,7 +92,7 @@ pub fn plan(c: &Contract) -> Plan {
         }
         Route::Product | Route::Reading => {
             p.methods.push("taste");
-            p.references.push("composition.md");
+            p.references.extend(["composition.md", "signs.md"]);
         }
         Route::Approved => p.references.push("build-the-frame.md"),
         Route::Refine | Route::Critique => p.references.push("signs.md"),

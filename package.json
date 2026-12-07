@@ -1,6 +1,6 @@
 {
   "name": "ultimate-frontend",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Install, update and remove a frontend design and browser review skill for Codex, Claude Code, Cursor, Copilot, Gemini CLI, OpenCode, Pi and 17 more agents.",
   "bin": {
     "ultimate-frontend": "bin/ultimate-frontend.mjs"
