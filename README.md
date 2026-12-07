@@ -5,10 +5,28 @@ One skill for coding agents that design, build, and review web interfaces. Give 
 From your project root:
 
 ```sh
-npx ultimate-frontend install
+npx ultimate-frontend@latest install
 ```
 
-Choose your agent and reload it. Requires Node.js 20 or later. Supports Codex, Claude Code, Cursor, GitHub Copilot, Gemini CLI, OpenCode, and Pi.
+Choose one or more agents, then choose this project, your user (global), or both. Reload the agent. Requires Node.js 20 or later.
+
+For scripts, name the agents and scope:
+
+```sh
+npx ultimate-frontend@latest install --agent claude,codex,cursor --global
+```
+
+`--project` installs into the project's skill folders, the default. `--global` installs into your user's skill folders, so every project sees the skill. Pass both to do both. Run `npx ultimate-frontend agents` for all 24 supported agents and their folders. Codex, Claude Code, Cursor, GitHub Copilot, Gemini CLI, OpenCode and Pi are among them. Agents that read the same folder share one copy.
+
+### Update
+
+```sh
+npx ultimate-frontend@latest update
+```
+
+This updates every copy it finds in the current project and in your global folders. Keep `@latest`: without it, `npx` may run an older cached installer. The installer tells you when npm has a newer release. `npx ultimate-frontend check` checks on demand. Set `ULTIMATE_FRONTEND_NO_UPDATE_CHECK=1` to turn the notice off; it is also off in CI.
+
+A copy that you edited is not replaced. `update --force` replaces it and moves your copy next to the skills folder as a `.ultimate-frontend-backup-*` folder. `list` shows each copy and its version; `uninstall --agent NAME` removes one. `--dry-run` shows what would change.
 
 ## Why
 

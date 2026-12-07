@@ -1,8 +1,14 @@
 # Skill distribution
 
-Install one copy of `skills/ultimate-frontend` in the project directory that the chosen agent scans. Keep one source of instructions and copy the references, attribution, notices and licenses with it. The installer does not modify agent settings, add hooks, install browsers or build the optional Rust CLI. Project layouts follow [Impeccable's provider directory table](https://github.com/pbakaus/impeccable#installation).
+Install one copy of `skills/ultimate-frontend` in each skills folder that the chosen agents scan, in the project, in the user's home folder, or both. Keep one source of instructions and copy the references, attribution, notices and licenses with it. The installer does not modify agent settings, add hooks, install browsers or build the optional Rust CLI. The project layouts of the first seven agents follow [Impeccable's provider directory table](https://github.com/pbakaus/impeccable#installation). The other agents and all global folders follow the [skills CLI agent table](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). `lib/agents.mjs` holds the table.
 
-The installer must work from the packed npm artifact, without dependencies or a network connection after download. Test each destination in a temporary project. A repeat install must leave matching files alone and refuse a conflicting or linked destination. A user can review and move an old installation before installing a different version.
+The installer must work from the packed npm artifact, without dependencies or a network connection after download. Test each destination in a temporary project and a temporary home folder. A repeat install must leave matching files alone. Inside a project it must refuse a linked destination or provider folder. A global folder may be reached through a link, because dotfile managers often link `~/.claude` and similar folders.
+
+## Versions and updates
+
+Each copy holds `.ultimate-frontend.json` with its version and a hash of its files. `update` and `install` replace a copy only when its files still match that hash, so a local edit is never overwritten silently. Copies installed by 0.6.0 to 0.7.2 have no marker; `lib/legacy-hashes.mjs` lists their hash. Add a release's hash there only if a future release drops the marker. `--force` moves an edited copy to a `.ultimate-frontend-backup-*` folder beside the skills folder, where agents don't load it.
+
+The update notice asks the npm registry for `ultimate-frontend/latest` with a short timeout. It caches the answer for a day. It is off when `CI`, `NO_UPDATE_NOTIFIER` or `ULTIMATE_FRONTEND_NO_UPDATE_CHECK` is set, or npm runs offline. A failed check never fails a command.
 
 Release checks cover the packaged installer, engine CLI, and browser adapter. Agent discovery is a separate host-level check: a correct directory layout does not prove a live agent loaded the skill.
 
